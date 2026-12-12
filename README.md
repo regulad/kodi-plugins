@@ -94,3 +94,10 @@ python tools/build.py sources upstream/tools/create_repository.py dist
 
 The output directory must be empty. The deployment command is
 `python tools/deploy.py dist`, with the SSH secrets supplied via environment.
+
+## LLM usage
+
+<!--AI_USAGE_DISCLOSED-->
+OpenAI's Codex using the models Claude Fable 5, Claude Opus 5, Claude Opus 5.5, Claude Sonnet 5, and
+Claude Sonnet 5.5 and Anthropic's Claude Code using the model Claude Opus 5.5 were used to
+accelerate the iteration of this project.
